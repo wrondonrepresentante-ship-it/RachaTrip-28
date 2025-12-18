@@ -1,0 +1,9 @@
+{
+  "name": "Copy RachaTrip 28",
+  "description": "Um aplicativo colaborativo para dividir despesas de viagem. Com suporte offline, multi-moedas e leitura de recibos com IA.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation",
+    "microphone"
+  ]
+}
